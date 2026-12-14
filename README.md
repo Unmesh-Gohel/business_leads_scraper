@@ -184,3 +184,9 @@ Optional custom fields:
 - Respect Google API quota and billing settings.
 - Follow local laws and platform terms before outreach.
 - AI output is **assistive**: review before sending; do not rely on it for regulated claims.
+
+
+---
+
+**Built by [Unmesh Gohel](https://www.linkedin.com/in/unmesh-gohel-496044a0), founder of [Versatile AI](https://www.versatileaisolutions.com).**
+I build AI automation systems for growing businesses. Want something like this for your team? [Book a call](https://www.versatileaisolutions.com).
